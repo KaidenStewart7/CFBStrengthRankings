@@ -3,7 +3,7 @@ from database_queries import DatabaseQueries
 
 
 # Week to load games of
-WEEK = 12
+WEEK = 13
 
 # Regular or Postseason
 SEASON_TYPE = "regular"
