@@ -3,14 +3,14 @@
 
 SEASON SUMMARY
 ----------------------------------------------------------------------
-Games Evaluated:          687
-Correct Winner Picks:     469
-Incorrect Winner Picks:   218
-Winner Prediction %:      68.27%
-Mean Absolute Error:      13.22 points
-Average Prediction Error: +0.67 points
-Average Predicted Margin: 9.97 points
-Average Actual Margin:    9.30 points
+Games Evaluated:          756
+Correct Winner Picks:     520
+Incorrect Winner Picks:   236
+Winner Prediction %:      68.78%
+Mean Absolute Error:      13.12 points
+Average Prediction Error: +0.78 points
+Average Predicted Margin: 10.01 points
+Average Actual Margin:    9.23 points
 
 
 WEEKLY PERFORMANCE
@@ -27,6 +27,7 @@ Week 9: 38/56 correct (67.86%) | MAE: 14.29
 Week 10: 39/62 correct (62.90%) | MAE: 13.56
 Week 11: 48/67 correct (71.64%) | MAE: 14.37
 Week 12: 51/66 correct (77.27%) | MAE: 11.13
+Week 13: 51/69 correct (73.91%) | MAE: 12.12
 
 
 COMPLETED GAME RESULTS
@@ -6214,4 +6215,625 @@ Actual Margin: +7.0
 Winner Prediction: CORRECT
 Prediction Error: -4.0
 Absolute Error: 4.0
+----------------------------------------------------------------------
+Week 13: Akron vs Buffalo
+Projected Winner: Buffalo
+Projected Line: 21.5
+Actual Winner: Buffalo
+Actual Margin: +8.0
+Winner Prediction: CORRECT
+Prediction Error: +13.5
+Absolute Error: 13.5
+----------------------------------------------------------------------
+Week 13: Alabama vs Auburn
+Projected Winner: Alabama
+Projected Line: 14.0
+Actual Winner: Auburn
+Actual Margin: -7.0
+Winner Prediction: INCORRECT
+Prediction Error: +21.0
+Absolute Error: 21.0
+----------------------------------------------------------------------
+Week 13: Arizona vs Arizona State
+Projected Winner: Arizona
+Projected Line: 11.0
+Actual Winner: Arizona
+Actual Margin: +21.0
+Winner Prediction: CORRECT
+Prediction Error: -10.0
+Absolute Error: 10.0
+----------------------------------------------------------------------
+Week 13: Arkansas vs LSU
+Projected Winner: LSU
+Projected Line: 8.5
+Actual Winner: LSU
+Actual Margin: +15.0
+Winner Prediction: CORRECT
+Prediction Error: -6.5
+Absolute Error: 6.5
+----------------------------------------------------------------------
+Week 13: Arkansas State vs Troy
+Projected Winner: Arkansas State
+Projected Line: 3.0
+Actual Winner: Arkansas State
+Actual Margin: +14.0
+Winner Prediction: CORRECT
+Prediction Error: -11.0
+Absolute Error: 11.0
+----------------------------------------------------------------------
+Week 13: BYU vs Cincinnati
+Projected Winner: BYU
+Projected Line: 15.5
+Actual Winner: BYU
+Actual Margin: +32.0
+Winner Prediction: CORRECT
+Prediction Error: -16.5
+Absolute Error: 16.5
+----------------------------------------------------------------------
+Week 13: Ball State vs Central Michigan
+Projected Winner: Central Michigan
+Projected Line: 5.5
+Actual Winner: Central Michigan
+Actual Margin: +7.0
+Winner Prediction: CORRECT
+Prediction Error: -1.5
+Absolute Error: 1.5
+----------------------------------------------------------------------
+Week 13: Bowling Green vs Massachusetts
+Projected Winner: Bowling Green
+Projected Line: 2.0
+Actual Winner: Massachusetts
+Actual Margin: -3.0
+Winner Prediction: INCORRECT
+Prediction Error: +5.0
+Absolute Error: 5.0
+----------------------------------------------------------------------
+Week 13: California vs Pittsburgh
+Projected Winner: Pittsburgh
+Projected Line: 8.0
+Actual Winner: California
+Actual Margin: -24.0
+Winner Prediction: INCORRECT
+Prediction Error: +32.0
+Absolute Error: 32.0
+----------------------------------------------------------------------
+Week 13: Charlotte vs Navy
+Projected Winner: Navy
+Projected Line: 6.5
+Actual Winner: Navy
+Actual Margin: +2.0
+Winner Prediction: CORRECT
+Prediction Error: +4.5
+Absolute Error: 4.5
+----------------------------------------------------------------------
+Week 13: Clemson vs South Carolina
+Projected Winner: Clemson
+Projected Line: 1.0
+Actual Winner: Clemson
+Actual Margin: +4.0
+Winner Prediction: CORRECT
+Prediction Error: -3.0
+Absolute Error: 3.0
+----------------------------------------------------------------------
+Week 13: Colorado vs UCF
+Projected Winner: UCF
+Projected Line: 6.0
+Actual Winner: Colorado
+Actual Margin: -19.0
+Winner Prediction: INCORRECT
+Prediction Error: +25.0
+Absolute Error: 25.0
+----------------------------------------------------------------------
+Week 13: Colorado State vs Boise State
+Projected Winner: Boise State
+Projected Line: 25.0
+Actual Winner: Boise State
+Actual Margin: +21.0
+Winner Prediction: CORRECT
+Prediction Error: +4.0
+Absolute Error: 4.0
+----------------------------------------------------------------------
+Week 13: Delaware vs Jacksonville State
+Projected Winner: Jacksonville State
+Projected Line: 6.5
+Actual Winner: Jacksonville State
+Actual Margin: +14.0
+Winner Prediction: CORRECT
+Prediction Error: -7.5
+Absolute Error: 7.5
+----------------------------------------------------------------------
+Week 13: East Carolina vs Florida Atlantic
+Projected Winner: East Carolina
+Projected Line: 4.5
+Actual Winner: Florida Atlantic
+Actual Margin: -26.0
+Winner Prediction: INCORRECT
+Prediction Error: +30.5
+Absolute Error: 30.5
+----------------------------------------------------------------------
+Week 13: Eastern Michigan vs Kent State
+Projected Winner: Eastern Michigan
+Projected Line: 9.0
+Actual Winner: Eastern Michigan
+Actual Margin: +5.0
+Winner Prediction: CORRECT
+Prediction Error: +4.0
+Absolute Error: 4.0
+----------------------------------------------------------------------
+Week 13: Florida International vs Sam Houston
+Projected Winner: Florida International
+Projected Line: 15.0
+Actual Winner: Florida International
+Actual Margin: +12.0
+Winner Prediction: CORRECT
+Prediction Error: +3.0
+Absolute Error: 3.0
+----------------------------------------------------------------------
+Week 13: Florida State vs Florida
+Projected Winner: Florida
+Projected Line: 9.0
+Actual Winner: Florida
+Actual Margin: +16.0
+Winner Prediction: CORRECT
+Prediction Error: -7.0
+Absolute Error: 7.0
+----------------------------------------------------------------------
+Week 13: Fresno State vs Oregon State
+Projected Winner: Fresno State
+Projected Line: 0.5
+Actual Winner: Oregon State
+Actual Margin: -28.0
+Winner Prediction: INCORRECT
+Prediction Error: +28.5
+Absolute Error: 28.5
+----------------------------------------------------------------------
+Week 13: Georgia vs Georgia Tech
+Projected Winner: Georgia
+Projected Line: 38.0
+Actual Winner: Georgia
+Actual Margin: +63.0
+Winner Prediction: CORRECT
+Prediction Error: -25.0
+Absolute Error: 25.0
+----------------------------------------------------------------------
+Week 13: Georgia Southern vs Louisiana Tech
+Projected Winner: Louisiana Tech
+Projected Line: 3.0
+Actual Winner: Georgia Southern
+Actual Margin: -38.0
+Winner Prediction: INCORRECT
+Prediction Error: +41.0
+Absolute Error: 41.0
+----------------------------------------------------------------------
+Week 13: Georgia State vs Louisiana
+Projected Winner: Louisiana
+Projected Line: 10.0
+Actual Winner: Louisiana
+Actual Margin: +2.0
+Winner Prediction: CORRECT
+Prediction Error: +8.0
+Absolute Error: 8.0
+----------------------------------------------------------------------
+Week 13: Hawai'i vs Sacramento State
+Projected Winner: Hawai'i
+Projected Line: 14.5
+Actual Winner: Hawai'i
+Actual Margin: +3.0
+Winner Prediction: CORRECT
+Prediction Error: +11.5
+Absolute Error: 11.5
+----------------------------------------------------------------------
+Week 13: Houston vs Baylor
+Projected Winner: Houston
+Projected Line: 7.0
+Actual Winner: Houston
+Actual Margin: +3.0
+Winner Prediction: CORRECT
+Prediction Error: +4.0
+Absolute Error: 4.0
+----------------------------------------------------------------------
+Week 13: Indiana vs Purdue
+Projected Winner: Indiana
+Projected Line: 25.5
+Actual Winner: Indiana
+Actual Margin: +27.0
+Winner Prediction: CORRECT
+Prediction Error: -1.5
+Absolute Error: 1.5
+----------------------------------------------------------------------
+Week 13: Iowa vs Nebraska
+Projected Winner: Iowa
+Projected Line: 8.5
+Actual Winner: Iowa
+Actual Margin: +24.0
+Winner Prediction: CORRECT
+Prediction Error: -15.5
+Absolute Error: 15.5
+----------------------------------------------------------------------
+Week 13: Iowa State vs Kansas State
+Projected Winner: Iowa State
+Projected Line: 8.0
+Actual Winner: Iowa State
+Actual Margin: +18.0
+Winner Prediction: CORRECT
+Prediction Error: -10.0
+Absolute Error: 10.0
+----------------------------------------------------------------------
+Week 13: James Madison vs Coastal Carolina
+Projected Winner: James Madison
+Projected Line: 15.5
+Actual Winner: James Madison
+Actual Margin: +56.0
+Winner Prediction: CORRECT
+Prediction Error: -40.5
+Absolute Error: 40.5
+----------------------------------------------------------------------
+Week 13: Kentucky vs Louisville
+Projected Winner: Louisville
+Projected Line: 0.5
+Actual Winner: Kentucky
+Actual Margin: -3.0
+Winner Prediction: INCORRECT
+Prediction Error: +3.5
+Absolute Error: 3.5
+----------------------------------------------------------------------
+Week 13: Maryland vs Penn State
+Projected Winner: Penn State
+Projected Line: 8.5
+Actual Winner: Penn State
+Actual Margin: +1.0
+Winner Prediction: CORRECT
+Prediction Error: +7.5
+Absolute Error: 7.5
+----------------------------------------------------------------------
+Week 13: Memphis vs Temple
+Projected Winner: Memphis
+Projected Line: 25.0
+Actual Winner: Temple
+Actual Margin: -4.0
+Winner Prediction: INCORRECT
+Prediction Error: +29.0
+Absolute Error: 29.0
+----------------------------------------------------------------------
+Week 13: Miami vs Boston College
+Projected Winner: Miami
+Projected Line: 25.5
+Actual Winner: Miami
+Actual Margin: +34.0
+Winner Prediction: CORRECT
+Prediction Error: -8.5
+Absolute Error: 8.5
+----------------------------------------------------------------------
+Week 13: Middle Tennessee vs New Mexico State
+Projected Winner: Middle Tennessee
+Projected Line: 13.0
+Actual Winner: Middle Tennessee
+Actual Margin: +14.0
+Winner Prediction: CORRECT
+Prediction Error: -1.0
+Absolute Error: 1.0
+----------------------------------------------------------------------
+Week 13: Missouri vs Oklahoma
+Projected Winner: Oklahoma
+Projected Line: 0.5
+Actual Winner: Oklahoma
+Actual Margin: +3.0
+Winner Prediction: CORRECT
+Prediction Error: -2.5
+Absolute Error: 2.5
+----------------------------------------------------------------------
+Week 13: Missouri State vs Liberty
+Projected Winner: Liberty
+Projected Line: 23.0
+Actual Winner: Liberty
+Actual Margin: +23.0
+Winner Prediction: CORRECT
+Prediction Error: +0.0
+Absolute Error: 0.0
+----------------------------------------------------------------------
+Week 13: New Mexico vs Air Force
+Projected Winner: New Mexico
+Projected Line: 7.5
+Actual Winner: New Mexico
+Actual Margin: +23.0
+Winner Prediction: CORRECT
+Prediction Error: -15.5
+Absolute Error: 15.5
+----------------------------------------------------------------------
+Week 13: North Carolina vs NC State
+Projected Winner: North Carolina
+Projected Line: 1.5
+Actual Winner: North Carolina
+Actual Margin: +29.0
+Winner Prediction: CORRECT
+Prediction Error: -27.5
+Absolute Error: 27.5
+----------------------------------------------------------------------
+Week 13: North Texas vs UAB
+Projected Winner: North Texas
+Projected Line: 8.0
+Actual Winner: North Texas
+Actual Margin: +15.0
+Winner Prediction: CORRECT
+Prediction Error: -7.0
+Absolute Error: 7.0
+----------------------------------------------------------------------
+Week 13: Northern Illinois vs UTEP
+Projected Winner: Northern Illinois
+Projected Line: 4.5
+Actual Winner: Northern Illinois
+Actual Margin: +7.0
+Winner Prediction: CORRECT
+Prediction Error: -2.5
+Absolute Error: 2.5
+----------------------------------------------------------------------
+Week 13: Northwestern vs Illinois
+Projected Winner: Northwestern
+Projected Line: 3.0
+Actual Winner: Northwestern
+Actual Margin: +14.0
+Winner Prediction: CORRECT
+Prediction Error: -11.0
+Absolute Error: 11.0
+----------------------------------------------------------------------
+Week 13: Ohio vs Toledo
+Projected Winner: Toledo
+Projected Line: 0.5
+Actual Winner: Toledo
+Actual Margin: +3.0
+Winner Prediction: CORRECT
+Prediction Error: -2.5
+Absolute Error: 2.5
+----------------------------------------------------------------------
+Week 13: Ohio State vs Michigan
+Projected Winner: Ohio State
+Projected Line: 14.0
+Actual Winner: Ohio State
+Actual Margin: +45.0
+Winner Prediction: CORRECT
+Prediction Error: -31.0
+Absolute Error: 31.0
+----------------------------------------------------------------------
+Week 13: Oklahoma State vs Kansas
+Projected Winner: Oklahoma State
+Projected Line: 14.0
+Actual Winner: Oklahoma State
+Actual Margin: +2.0
+Winner Prediction: CORRECT
+Prediction Error: +12.0
+Absolute Error: 12.0
+----------------------------------------------------------------------
+Week 13: Old Dominion vs Southern Miss
+Projected Winner: Old Dominion
+Projected Line: 3.0
+Actual Winner: Southern Miss
+Actual Margin: -17.0
+Winner Prediction: INCORRECT
+Prediction Error: +20.0
+Absolute Error: 20.0
+----------------------------------------------------------------------
+Week 13: Ole Miss vs Mississippi State
+Projected Winner: Ole Miss
+Projected Line: 12.5
+Actual Winner: Ole Miss
+Actual Margin: +24.0
+Winner Prediction: CORRECT
+Prediction Error: -11.5
+Absolute Error: 11.5
+----------------------------------------------------------------------
+Week 13: Oregon vs Washington
+Projected Winner: Oregon
+Projected Line: 10.5
+Actual Winner: Washington
+Actual Margin: -6.0
+Winner Prediction: INCORRECT
+Prediction Error: +16.5
+Absolute Error: 16.5
+----------------------------------------------------------------------
+Week 13: Rice vs Army
+Projected Winner: Army
+Projected Line: 10.5
+Actual Winner: Army
+Actual Margin: +18.0
+Winner Prediction: CORRECT
+Prediction Error: -7.5
+Absolute Error: 7.5
+----------------------------------------------------------------------
+Week 13: Rutgers vs Michigan State
+Projected Winner: Rutgers
+Projected Line: 2.5
+Actual Winner: Michigan State
+Actual Margin: -4.0
+Winner Prediction: INCORRECT
+Prediction Error: +6.5
+Absolute Error: 6.5
+----------------------------------------------------------------------
+Week 13: San José State vs North Dakota State
+Projected Winner: North Dakota State
+Projected Line: 14.0
+Actual Winner: North Dakota State
+Actual Margin: +7.0
+Winner Prediction: CORRECT
+Prediction Error: +7.0
+Absolute Error: 7.0
+----------------------------------------------------------------------
+Week 13: South Alabama vs App State
+Projected Winner: South Alabama
+Projected Line: 1.5
+Actual Winner: South Alabama
+Actual Margin: +7.0
+Winner Prediction: CORRECT
+Prediction Error: -5.5
+Absolute Error: 5.5
+----------------------------------------------------------------------
+Week 13: South Florida vs Tulane
+Projected Winner: South Florida
+Projected Line: 0.5
+Actual Winner: South Florida
+Actual Margin: +10.0
+Winner Prediction: CORRECT
+Prediction Error: -9.5
+Absolute Error: 9.5
+----------------------------------------------------------------------
+Week 13: Stanford vs SMU
+Projected Winner: SMU
+Projected Line: 5.0
+Actual Winner: Stanford
+Actual Margin: -1.0
+Winner Prediction: INCORRECT
+Prediction Error: +6.0
+Absolute Error: 6.0
+----------------------------------------------------------------------
+Week 13: Syracuse vs Notre Dame
+Projected Winner: Notre Dame
+Projected Line: 24.0
+Actual Winner: Notre Dame
+Actual Margin: +35.0
+Winner Prediction: CORRECT
+Prediction Error: -11.0
+Absolute Error: 11.0
+----------------------------------------------------------------------
+Week 13: Texas A&M vs Texas
+Projected Winner: Texas
+Projected Line: 19.0
+Actual Winner: Texas
+Actual Margin: +10.0
+Winner Prediction: CORRECT
+Prediction Error: +9.0
+Absolute Error: 9.0
+----------------------------------------------------------------------
+Week 13: Texas Tech vs TCU
+Projected Winner: Texas Tech
+Projected Line: 21.0
+Actual Winner: Texas Tech
+Actual Margin: +21.0
+Winner Prediction: CORRECT
+Prediction Error: +0.0
+Absolute Error: 0.0
+----------------------------------------------------------------------
+Week 13: UCLA vs USC
+Projected Winner: UCLA
+Projected Line: 12.0
+Actual Winner: USC
+Actual Margin: -35.0
+Winner Prediction: INCORRECT
+Prediction Error: +47.0
+Absolute Error: 47.0
+----------------------------------------------------------------------
+Week 13: UL Monroe vs Marshall
+Projected Winner: Marshall
+Projected Line: 6.0
+Actual Winner: Marshall
+Actual Margin: +10.0
+Winner Prediction: CORRECT
+Prediction Error: -4.0
+Absolute Error: 4.0
+----------------------------------------------------------------------
+Week 13: UNLV vs Nevada
+Projected Winner: UNLV
+Projected Line: 7.0
+Actual Winner: UNLV
+Actual Margin: +20.0
+Winner Prediction: CORRECT
+Prediction Error: -13.0
+Absolute Error: 13.0
+----------------------------------------------------------------------
+Week 13: UTSA vs Tulsa
+Projected Winner: UTSA
+Projected Line: 8.0
+Actual Winner: UTSA
+Actual Margin: +6.0
+Winner Prediction: CORRECT
+Prediction Error: +2.0
+Absolute Error: 2.0
+----------------------------------------------------------------------
+Week 13: Utah vs West Virginia
+Projected Winner: Utah
+Projected Line: 28.0
+Actual Winner: Utah
+Actual Margin: +24.0
+Winner Prediction: CORRECT
+Prediction Error: +4.0
+Absolute Error: 4.0
+----------------------------------------------------------------------
+Week 13: Utah State vs Texas State
+Projected Winner: Texas State
+Projected Line: 7.5
+Actual Winner: Utah State
+Actual Margin: -6.0
+Winner Prediction: INCORRECT
+Prediction Error: +13.5
+Absolute Error: 13.5
+----------------------------------------------------------------------
+Week 13: Vanderbilt vs Tennessee
+Projected Winner: Tennessee
+Projected Line: 21.0
+Actual Winner: Tennessee
+Actual Margin: +14.0
+Winner Prediction: CORRECT
+Prediction Error: +7.0
+Absolute Error: 7.0
+----------------------------------------------------------------------
+Week 13: Virginia Tech vs Virginia
+Projected Winner: Virginia Tech
+Projected Line: 0.5
+Actual Winner: Virginia
+Actual Margin: -24.0
+Winner Prediction: INCORRECT
+Prediction Error: +24.5
+Absolute Error: 24.5
+----------------------------------------------------------------------
+Week 13: Wake Forest vs Duke
+Projected Winner: Wake Forest
+Projected Line: 16.0
+Actual Winner: Wake Forest
+Actual Margin: +24.0
+Winner Prediction: CORRECT
+Prediction Error: -8.0
+Absolute Error: 8.0
+----------------------------------------------------------------------
+Week 13: Washington State vs San Diego State
+Projected Winner: San Diego State
+Projected Line: 11.5
+Actual Winner: Washington State
+Actual Margin: -6.0
+Winner Prediction: INCORRECT
+Prediction Error: +17.5
+Absolute Error: 17.5
+----------------------------------------------------------------------
+Week 13: Western Kentucky vs Kennesaw State
+Projected Winner: Kennesaw State
+Projected Line: 3.5
+Actual Winner: Kennesaw State
+Actual Margin: +4.0
+Winner Prediction: CORRECT
+Prediction Error: -0.5
+Absolute Error: 0.5
+----------------------------------------------------------------------
+Week 13: Western Michigan vs Miami (OH)
+Projected Winner: Western Michigan
+Projected Line: 9.0
+Actual Winner: Miami (OH)
+Actual Margin: -4.0
+Winner Prediction: INCORRECT
+Prediction Error: +13.0
+Absolute Error: 13.0
+----------------------------------------------------------------------
+Week 13: Wisconsin vs Minnesota
+Projected Winner: Wisconsin
+Projected Line: 9.5
+Actual Winner: Wisconsin
+Actual Margin: +23.0
+Winner Prediction: CORRECT
+Prediction Error: -13.5
+Absolute Error: 13.5
+----------------------------------------------------------------------
+Week 13: Wyoming vs UConn
+Projected Winner: UConn
+Projected Line: 0.0
+Actual Winner: UConn
+Actual Margin: +7.0
+Winner Prediction: CORRECT
+Prediction Error: -7.0
+Absolute Error: 7.0
 ----------------------------------------------------------------------
